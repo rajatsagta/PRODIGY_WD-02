@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="Stopwatch">
+      <h1 class="brand">ChronoA</h1>
+
+      <div class="display" aria-live="polite" aria-atomic="true">
+        <span id="hours">00</span><span class="sep">:</span>
+        <span id="minutes">00</span><span class="sep">:</span>
+        <span id="seconds">00</span><span class="sep">.</span>
+        <span id="millis">000</span>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary" aria-pressed="false">Start</button>
+        <button id="lapBtn" class="btn" disabled>Lap</button>
+        <button id="resetBtn" class="btn danger" disabled>Reset</button>
+      </div>
+
+      <p class="hint">Shortcuts: <kbd>Space</kbd> start/pause · <kbd>L</kbd> lap · <kbd>R</kbd> reset</p>
+
+      <div class="laps">
+        <header>
+          <span>#</span><span>Lap</span><span>Total</span>
+        </header>
+        <ol id="lapList" class="lap-list" aria-live="polite"></ol>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
